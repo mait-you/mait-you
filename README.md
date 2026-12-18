@@ -1,49 +1,84 @@
-<a href="#">
-    <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=120&section=header" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=120&section=header" />
+
 <div align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="150">
+
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="150" alt="Coding cat" />
+
   <br/>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&pause=1000&color=F7F7F7&width=435&lines=Hi!+I%E2%80%99m+Mohamed+Ait+Youssef;Computer+Science+Student" alt="Typing SVG" />
-  </a>
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1500&color=9745F5&center=true&vCenter=true&width=600&lines=Hi,+I'm+Mohamed+Ait+Youssef;Software+Engineering+Student;Frontend+Developer;Linux+Enthusiast" alt="Typing SVG" />
+
 </div>
 
 ---
 
-### 💫 **About Me:**
-👋 Hi! I’m **Mohamed Ait Youssef**, a **Computer Science student** at **1337 | UM6P | 42 The Network** and a **software developer** passionate about learning and creating innovative projects.
+## About Me
 
-- 🔭 I’m currently exploring **open-source contributions**.
-- 💡 I enjoy **problem-solving** and **building scalable applications**.
-- 🤝 I’m open to **collaborating** on interesting projects.
-- ⚡ Fun fact: **I believe debugging is like being a detective! 🕵️‍♂️**
+I'm **Mohamed Ait Youssef**, a software engineering student at **1337 Coding School (42 Network)** with a strong interest in frontend development, software engineering and Linux.
 
----
+I enjoy building web applications, solving problems and understanding how things work behind the scenes.
 
-### 📊 **GitHub Stats:**
+- Currently exploring modern web technologies and open-source development.
+- Interested in clean code, accessibility and user experience.
+- Enthusiastic about Linux, customization and developer tools.
+- Open to collaboration and learning from other developers.
 
-<div align="center" style="display: flex; justify-content: center; align-items: center;">
-    <a href="https://github.com/mait-you">
-      <img height=200 align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api?username=mait-you&show_icons=true&theme=tokyonight&card_width=250">
-    </a>
-    <a href="https://github.com/mait-you">
-      <img height=200 align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mait-you&layout=compact&theme=tokyonight&card_width=250">
-    </a>
-</div>
+## Technologies & Tools
 
----
-
-### 🌐 **Socials:**
 <div align="center">
-  <a href="https://discord.gg/mait-you"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://x.com/mait-you"><img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="https://instagram.com/mait_you"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
-  <a href="https://facebook.com/mait-you"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,html,css,bash&theme=dark" />
+
+<br/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,figma&theme=dark" />
+
+<br/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres&theme=dark" />
+
+<br/>
+
+**Tools & Environment**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,arch,vscode,postman,npm&theme=dark" />
+
 </div>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=mait-you&label=Profile%20views&color=0e75b6&style=flat" alt="mait-you" /> </p>
+## Development Environment
 
-<a href="#">
-    <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=120&section=footer" />
+```yaml
+OS: Arch Linux
+Window Manager: Hyprland
+Shell: Zsh
+Terminal: Foot
+Editor: VSCodium
+Font: JetBrains Mono Nerd Font
+```
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mohamed-ait-youssef-75b98b335/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<a href="mailto:mohamedaityoussef.ap06@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/mait-you">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=120&section=footer" />
