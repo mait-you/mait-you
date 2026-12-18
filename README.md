@@ -51,17 +51,6 @@ I enjoy building web applications, solving problems and understanding how things
 
 </div>
 
-## Development Environment
-
-```yaml
-OS: Arch Linux
-Window Manager: Hyprland
-Shell: Zsh
-Terminal: Foot
-Editor: VSCodium
-Font: JetBrains Mono Nerd Font
-```
-
 ## Connect With Me
 
 <div align="center">
