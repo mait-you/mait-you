@@ -58,13 +58,9 @@ I enjoy building web applications, solving problems and understanding how things
 <a href="https://www.linkedin.com/in/mohamed-ait-youssef-75b98b335/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:mohamedaityoussef.ap06@gmail.com">
+<a href="mailto:maityou.me@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://github.com/mait-you">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
 <br/><br/>
 
 
